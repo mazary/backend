@@ -4,7 +4,7 @@ Esta es la versión genuina y original del sitio web.
 Contiene todo el diseño, lógica y estructura principal.
 No debe ser modificada sin antes hacer una copia.
 
-Fecha de última edición: [ESCRIBE AQUÍ LA FECHA]
+Fecha de última edición: [29/8/2029]
 Autor: Edgar Domingo Olivas
 Notas:
 - Este archivo es la base de futuras versiones.
